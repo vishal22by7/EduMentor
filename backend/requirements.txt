@@ -1,0 +1,25 @@
+# EduMentor Backend Dependencies
+# Python 3.10+ required
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+slowapi==0.1.9
+
+# AI & LLM Provider - Hugging Face ONLY (FREE)
+huggingface-hub>=0.26.5
+
+# Database
+sqlalchemy==2.0.36
+
+# Data Models & Validation
+pydantic==2.10.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Utilities
+python-dateutil==2.8.2
+
+# NLP Preprocessing
+textblob==0.17.1
